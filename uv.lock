@@ -8,6 +8,19 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 
+[options]
+
+[options.exclude-newer-package]
+hive-nectar = false
+nectarengine = false
+prek = false
+qtile = false
+ruff = false
+semble = false
+strip-tags = false
+ty = false
+yt-dlp = false
+
 [[package]]
 name = "alabaster"
 version = "0.7.16"
@@ -699,7 +712,7 @@ wheels = [
 
 [[package]]
 name = "nectarengine"
-version = "1.0.1"
+version = "1.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "click-shell" },

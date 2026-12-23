@@ -16,6 +16,7 @@ __all__ = [
     "api",
     "cli",
     "collection",
+    "cortex_signal",
     "exceptions",
     "market",
     "nftmarket",
