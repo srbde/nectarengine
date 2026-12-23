@@ -6,7 +6,7 @@ import logging
 try:
     __version__ = importlib.metadata.version("nectarengine")
 except importlib.metadata.PackageNotFoundError:
-    __version__ = "1.0.2"
+    __version__ = "1.1.0"
 
 # Silence httpx logs (defaults to INFO)
 logging.getLogger("httpx").setLevel(logging.WARNING)

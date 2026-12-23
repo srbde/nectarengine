@@ -10,7 +10,7 @@ import httpx2
 try:
     nectarengine_version = importlib.metadata.version("nectarengine")
 except importlib.metadata.PackageNotFoundError:
-    nectarengine_version = "1.0.2"
+    nectarengine_version = "1.1.0"
 
 log = logging.getLogger(__name__)
 
