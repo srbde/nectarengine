@@ -16,24 +16,12 @@ interactions:
     uri: https://beacon.peakd.com/api/he/nodes
   response:
     body:
-      string: !!binary |
-        KLUv/QBYVRAA9ppPIFBH1QFDRLwQB1msE7NjF/cwDldV3V/6n99IeVoxMzNrRQBFAEcAydHYAlgO
-        I1GGcqhDm/5zDP9jIkkLpVZTlg6nFors2mVAU2vT6D0lT4VCm9G/o00/tkdMZC0UcrgwkhybILI2
-        ZehFRRAI0ZvYPLXj5uQS0B+E+/kel4DsQC10Sv9+Ru+Hb8Yn3z0TaKHPIzVutgo0nSylf9xooZo+
-        /Rot1Go6J0MoTS00QEnWLtUCUMto2Tr2YMywFiU5FGAkCwZP7ezR0SsSBvSb6GA3DTmaD5/86NA9
-        2PIZcs8J+aDHPXIH30xLBf24hyc3MyMn/F3jTjICkgIDBrawhLSPsaZRcBdDdkG897vph285kj2w
-        gzoa5HDnk27A/5YdQ5kQtgibXEo+lx1Dsix7R3R8CSRRyyZmdj7uzzhLWRQjRajxJZm5QAIpBaUF
-        qbQGcMIxIsoDEmigMApDCRgKJKAYkKIIGIERQIFhQiOkomFmYvpzjiblYzQuxd/efw/jBLMlqCVG
-        FpDdP7XKgLARLBmWUCmUbvNN7wavIhq25zmEioRzqrNYQcx10R+EE6WbUks4AFEZJkQgZRvHiBMD
-        Tn/ygVBGVLjvRSg6gDeQE8Do6rA8vRKz+764ABhJcQghagxcccNxJo92G3mwsDFKxAdoSCEpWIBu
-        d0s00lP0q3xZGH+hRKqasVED
+      string: '[{"name":"enginerpc.com","endpoint":"https://enginerpc.com","version":"ivm-1.1.4","score":100,"updated_at":"2026-05-29T13:25:01.156Z","success":10,"fail":0,"features":["is_full","get_transaction","get_status","check_last_block_vs_hive","get_block_info","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]},{"name":"api2.hive-engine.com","endpoint":"https://api2.hive-engine.com/rpc/","version":"ivm-1.1.4","score":85,"updated_at":"2026-05-29T13:25:01.691Z","success":7,"fail":3,"features":["get_status","check_last_block_vs_hive","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]},{"name":"api.hive-engine.com","endpoint":"https://api.hive-engine.com/rpc/","version":"ivm-1.1.3","score":100,"updated_at":"2026-05-29T13:25:02.213Z","success":10,"fail":0,"features":["is_full","get_transaction","get_status","check_last_block_vs_hive","get_block_info","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]},{"name":"api.primersion.com","endpoint":"https://api.primersion.com","version":"-","score":0,"updated_at":"2026-05-29T13:25:02.696Z","success":0,"fail":10,"features":[]},{"name":"herpc.dtools.dev","endpoint":"https://herpc.dtools.dev","version":"ivm-1.1.4","score":100,"updated_at":"2026-05-29T13:25:03.054Z","success":10,"fail":0,"features":["is_full","get_transaction","get_status","check_last_block_vs_hive","get_block_info","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]},{"name":"herpc.kanibot.com","endpoint":"https://herpc.kanibot.com","version":"ivm-1.1.4","score":85,"updated_at":"2026-05-29T13:25:03.957Z","success":7,"fail":3,"features":["get_status","check_last_block_vs_hive","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]},{"name":"he.sourov.dev","endpoint":"https://he.sourov.dev","version":"ivm-1.1.3","score":85,"updated_at":"2026-05-29T13:25:04.347Z","success":7,"fail":3,"features":["get_status","check_last_block_vs_hive","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]},{"name":"v6-he.atexoras.com:2083","endpoint":"https://v6-he.atexoras.com:2083","version":"ivm-1.1.3","score":100,"updated_at":"2026-05-29T13:25:08.529Z","success":10,"fail":0,"features":["is_full","get_transaction","get_status","check_last_block_vs_hive","get_block_info","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]},{"name":"herpc.actifit.io","endpoint":"https://herpc.actifit.io","version":"ivm-1.1.4","score":100,"updated_at":"2026-05-29T13:25:09.431Z","success":10,"fail":0,"features":["is_full","get_transaction","get_status","check_last_block_vs_hive","get_block_info","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]},{"name":"he.c0ff33a.uk","endpoint":"https://he.c0ff33a.uk","version":"ivm-1.1.3","score":100,"updated_at":"2026-05-29T13:25:09.937Z","success":10,"fail":0,"features":["is_full","get_transaction","get_status","check_last_block_vs_hive","get_block_info","get_number_of_tokens","get_number_of_diesel_liquidity_pools","check_market_metrics","get_a_contract","get_a_specific_nft"]}]'
     headers:
       CF-RAY:
       - a035db15bd4112ed-ATL
       Connection:
       - keep-alive
-      Content-Encoding:
-      - zstd
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -108,18 +96,12 @@ interactions:
     uri: https://beacon.peakd.com/api/heh/nodes
   response:
     body:
-      string: !!binary |
-        KLUv/QBY9QUAQg0pIFBnrANDjJEI3koHCWMI1tOQQ1Q1IPh/YJ/oA46qqrAGBoLClHIgCIA60Slu
-        MhJsN7VNUhLoYKds5Xdk+NJwRufa0ot4Qc8rZ7c9HC39wGuHo0PPvM5NPrpAYiDqWJowPYwAAkvJ
-        Sgpb7PpuC7PdmGcerWXoV0bHR0/Xw/hYbuLoRVEoP93N9Q1ffBi4R3eiUwsfAm7axGtUgYzNr7l+
-        nQZvUAgIAApQFZACqhoE1cCmmJhSc+Nl5mCt9g==
+      string: '[{"name":"history.hive-engine.com","endpoint":"https://history.hive-engine.com/","version":"-","score":100,"updated_at":"2026-05-29T13:25:03.415Z","success":3,"fail":0,"features":["get_account_history"],"is_history":true},{"name":"v6-he.atexoras.com:8443","endpoint":"https://v6-he.atexoras.com:8443/","version":"-","score":100,"updated_at":"2026-05-29T13:25:06.269Z","success":3,"fail":0,"features":["get_account_history"],"is_history":true}]'
     headers:
       CF-RAY:
       - a035db19fcb1bf90-ATL
       Connection:
       - keep-alive
-      Content-Encoding:
-      - zstd
       Content-Type:
       - application/json; charset=utf-8
       Date:
