@@ -16,18 +16,12 @@ interactions:
     uri: https://beacon.peakd.com/api/heh/nodes
   response:
     body:
-      string: !!binary |
-        KLUv/QBY9QUAQg0pIFBnrANDjJEI3koHCWMI1tOQQ1Q1IPh/YJ/oA46qqrAGBoLClHIgCIA60Slu
-        MhJsN7VNUhLoYKds5Xdk+NJwRufa0ot4Qc8rZ7c9HC39wGuHo0PPvM5NPrpAYiDqWJowPYwAAkvJ
-        Sgpb7PpuC7PdmGcerWXoV0bHR0/Xw/hYbuLoRVEoP93N9Q1ffBi4R3eiUwsfAm7axGtUgYzNr7l+
-        nQZvUAgIAApQFZACqhoE1cCmmJhSc+Nl5mCt9g==
+      string: '[{"name":"history.hive-engine.com","endpoint":"https://history.hive-engine.com/","version":"-","score":100,"updated_at":"2026-05-29T13:25:03.415Z","success":3,"fail":0,"features":["get_account_history"],"is_history":true},{"name":"v6-he.atexoras.com:8443","endpoint":"https://v6-he.atexoras.com:8443/","version":"-","score":100,"updated_at":"2026-05-29T13:25:06.269Z","success":3,"fail":0,"features":["get_account_history"],"is_history":true}]'
     headers:
       CF-RAY:
       - a035db355e57addc-ATL
       Connection:
       - keep-alive
-      Content-Encoding:
-      - zstd
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -102,18 +96,12 @@ interactions:
     uri: https://beacon.peakd.com/api/heh/nodes
   response:
     body:
-      string: !!binary |
-        KLUv/QBY9QUAQg0pIFBnrANDjJEI3koHCWMI1tOQQ1Q1IPh/YJ/oA46qqrAGBoLClHIgCIA60Slu
-        MhJsN7VNUhLoYKds5Xdk+NJwRufa0ot4Qc8rZ7c9HC39wGuHo0PPvM5NPrpAYiDqWJowPYwAAkvJ
-        Sgpb7PpuC7PdmGcerWXoV0bHR0/Xw/hYbuLoRVEoP93N9Q1ffBi4R3eiUwsfAm7axGtUgYzNr7l+
-        nQZvUAgIAApQFZACqhoE1cCmmJhSc+Nl5mCt9g==
+      string: '[{"name":"history.hive-engine.com","endpoint":"https://history.hive-engine.com/","version":"-","score":100,"updated_at":"2026-05-29T13:25:03.415Z","success":3,"fail":0,"features":["get_account_history"],"is_history":true},{"name":"v6-he.atexoras.com:8443","endpoint":"https://v6-he.atexoras.com:8443/","version":"-","score":100,"updated_at":"2026-05-29T13:25:06.269Z","success":3,"fail":0,"features":["get_account_history"],"is_history":true}]'
     headers:
       CF-RAY:
       - a035db398e0c2c05-ATL
       Connection:
       - keep-alive
-      Content-Encoding:
-      - zstd
       Content-Type:
       - application/json; charset=utf-8
       Date:
@@ -188,18 +176,12 @@ interactions:
     uri: https://beacon.peakd.com/api/heh/nodes
   response:
     body:
-      string: !!binary |
-        KLUv/QBY9QUAQg0pIFBnrANDjJEI3koHCWMI1tOQQ1Q1IPh/YJ/oA46qqrAGBoLClHIgCIA60Slu
-        MhJsN7VNUhLoYKds5Xdk+NJwRufa0ot4Qc8rZ7c9HC39wGuHo0PPvM5NPrpAYiDqWJowPYwAAkvJ
-        Sgpb7PpuC7PdmGcerWXoV0bHR0/Xw/hYbuLoRVEoP93N9Q1ffBi4R3eiUwsfAm7axGtUgYzNr7l+
-        nQZvUAgIAApQFZACqhoE1cCmmJhSc+Nl5mCt9g==
+      string: '[{"name":"history.hive-engine.com","endpoint":"https://history.hive-engine.com/","version":"-","score":100,"updated_at":"2026-05-29T13:25:03.415Z","success":3,"fail":0,"features":["get_account_history"],"is_history":true},{"name":"v6-he.atexoras.com:8443","endpoint":"https://v6-he.atexoras.com:8443/","version":"-","score":100,"updated_at":"2026-05-29T13:25:06.269Z","success":3,"fail":0,"features":["get_account_history"],"is_history":true}]'
     headers:
       CF-RAY:
       - a035db3de840a0f6-ATL
       Connection:
       - keep-alive
-      Content-Encoding:
-      - zstd
       Content-Type:
       - application/json; charset=utf-8
       Date:
